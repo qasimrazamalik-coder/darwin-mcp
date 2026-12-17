@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "workload": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "environment": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "result": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "label": "old"
+  },
+  "candidate": {
+    "workload": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "environment": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "result": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "label": "new"
+  },
+  "pairs": [
+    {
+      "id": "0",
+      "order": "BA",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "1",
+      "order": "AB",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "2",
+      "order": "BA",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "3",
+      "order": "AB",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "4",
+      "order": "BA",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "5",
+      "order": "AB",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "6",
+      "order": "BA",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "7",
+      "order": "AB",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "8",
+      "order": "BA",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "9",
+      "order": "AB",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "10",
+      "order": "BA",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    },
+    {
+      "id": "11",
+      "order": "AB",
+      "baseline_ns": 100,
+      "candidate_ns": 80
+    }
+  ]
+}
